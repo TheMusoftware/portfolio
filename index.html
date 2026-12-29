@@ -1441,9 +1441,9 @@
           <div class="app-icon icon-encrypted"><img src="app_ico/web/encrypted-logo.webp" alt="" width="52" height="52" loading="lazy" decoding="async"></div>
         </div>
         <div class="app-card-info">
-          <div class="app-category">Security · Open source</div>
+          <div class="app-category">Cryptography · Open source</div>
           <h4 class="app-title">EncryptEd</h4>
-          <p class="app-subtitle">Cross-platform AES &amp; RSA encryption utility (mobile &amp; desktop)</p>
+          <p class="app-subtitle">Learning app for classical ciphers, with lessons and quizzes</p>
         </div>
         <div class="app-card-foot">
           <div class="app-rating status-award"><span class="status-dot"></span>Grand Prix paper · BSUIR</div>
@@ -1535,7 +1535,7 @@
         </div>
       </article>
 
-      <article class="app-card" data-tags="flutter opensource" data-app="velos">
+      <article class="app-card" data-tags="flutter" data-app="velos">
         <div class="cover" style="--tint:#D9A630">
           <img class="ss ss-b" src="app_screenshoots/thumb/velos-burger2.webp" width="440" height="956" alt="" loading="lazy" decoding="async">
           <img class="ss ss-a" src="app_screenshoots/thumb/velos-burger1.webp" width="440" height="956" alt="" loading="lazy" decoding="async">
@@ -1547,7 +1547,7 @@
           <p class="app-subtitle">Restaurant digital menu &amp; reactive ordering app</p>
         </div>
         <div class="app-card-foot">
-          <div class="app-rating"><span class="status-dot"></span>Open source</div>
+          <div class="app-rating"><span class="status-dot"></span>Restaurant app</div>
           <button class="btn-get" type="button" aria-haspopup="dialog" aria-label="Velos Burger details">Details</button>
         </div>
       </article>
@@ -1824,14 +1824,14 @@
     },
     encrypted: {
       iconClass: 'icon-encrypted', iconImg: 'app_ico/web/encrypted-logo.webp',
-      category: 'SECURITY · UTILITIES',
+      category: 'CRYPTOGRAPHY · EDUCATION',
       title: 'EncryptEd',
-      subtitle: 'Cross-platform AES & RSA encryption utility (mobile & desktop)',
+      subtitle: 'Learning app for classical ciphers, with lessons and quizzes',
       rating: 'Software behind a Grand Prix paper — 61st BSUIR Conference',
-      platform: 'iOS, Android & Desktop', framework: 'Flutter / Dart', state: 'Clean Architecture', backend: 'Local Crypto',
-      desc: 'Open-source cross-platform Flutter application for text and file encryption, co-developed with Liubov Matusevich. The app was the software implementation behind the research paper "How Mathematics Works in Cryptography" (presented by Liubov), which received the Grand Prix among 29 entries at the 61st BSUIR Scientific Conference.\n\nAcknowledgment: with deep gratitude to Liubov Matusevich — for her brilliant insights in mathematical cryptography, her inspiring collaboration, and her exceptional presentation at BSUIR. Her dedication to bridging mathematical theory with software engineering made this Grand Prix achievement possible.',
-      highlights: ['Software behind a BSUIR Conference Grand Prix research paper', 'End-to-end AES & RSA cryptographic protocols', 'Cross-platform mobile & desktop build', 'Featured in the official university press release'],
-      tags: ['Flutter', 'Dart', 'Cryptography', 'AES / RSA', 'Security', 'Open Source'],
+      platform: 'iOS, Android & Web', framework: 'Flutter / Dart', state: 'Flutter widgets', backend: 'None',
+      desc: 'Open-source Flutter app that teaches the Caesar, Vernam, Hill and two-square ciphers through short lessons and quizzes, co-developed with Liubov Matusevich. The app was the software implementation behind the research paper "How Mathematics Works in Cryptography" (presented by Liubov), which received the Grand Prix among 29 entries at the 61st BSUIR Scientific Conference.\n\nAcknowledgment: with deep gratitude to Liubov Matusevich — for her brilliant insights in mathematical cryptography, her inspiring collaboration, and her exceptional presentation at BSUIR. Her dedication to bridging mathematical theory with software engineering made this Grand Prix achievement possible.',
+      highlights: ['Software behind a BSUIR Conference Grand Prix research paper', 'Lessons and quizzes on the Caesar, Vernam, Hill and two-square ciphers', 'Section on cryptographic standardization', 'Featured in the official university press release'],
+      tags: ['Flutter', 'Dart', 'Cryptography', 'Classical Ciphers', 'Education', 'Open Source'],
       links: [
         { text: 'GitHub Repo ↗', url: 'https://github.com/TheMusoftware/EncryptEd' },
         { text: 'Press Article ↗', url: 'https://mrk.bsuir.by/en/explore/news/1380/' }
@@ -1908,12 +1908,12 @@
       category: 'FOOD & DRINK · ORDERING',
       title: 'Velos Burger',
       subtitle: 'Digital restaurant menu & reactive ordering application',
-      rating: 'Open source · REST API',
+      rating: 'Restaurant app',
       platform: 'iOS & Android', framework: 'Flutter', state: 'Reactive State', backend: 'REST API',
       desc: 'Food ordering & digital menu application built in Flutter with reactive state management, custom order cart animations and a smooth checkout flow.',
-      highlights: ['Custom food menu & cart state management', 'Interactive transitions & checkout UX', 'Open-source Flutter repository'],
+      highlights: ['Custom food menu & cart state management', 'Interactive transitions & checkout UX'],
       tags: ['Flutter', 'Dart', 'REST API', 'E-Commerce UX', 'Cart Management'],
-      links: [{ text: 'GitHub Repo ↗', url: 'https://github.com/TheMusoftware/velos-burger' }],
+      links: [],
       screenshots: shots('velos-burger', 2)
     }
   };
