@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mustafa Kazi — Mobile Software Engineer (Flutter &amp; On-Device AI)</title>
-<meta name="description" content="Mobile Software Engineer building Flutter apps with on-device computer vision. Shipped Formetric to the App Store &amp; Google Play: 26–28 FPS pose tracking and camera-based heart rate. Hackathon 1st place; built the app behind a BSUIR Grand Prix paper.">
+<meta name="description" content="Mobile Software Engineer building Flutter apps with on-device computer vision. Built and shipped Formetric for iOS &amp; Android: 26–28 FPS pose tracking and camera-based heart rate. Hackathon 1st place; built the app behind a BSUIR Grand Prix paper.">
 <meta name="keywords" content="Mustafa Kazi, Flutter Developer, Mobile Software Engineer, Formetric, Dart, iOS, Android, Cryptography, Computer Vision, ML Kit, Riverpod, GetX, Supabase">
 <meta name="author" content="Mustafa Kazi">
 <meta name="theme-color" content="#0A0C0E" media="(prefers-color-scheme: dark)">
@@ -15,19 +15,19 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://themusoftware.github.io/portfolio/">
 <meta property="og:title" content="Mustafa Kazi — Mobile Software Engineer (Flutter &amp; On-Device AI)">
-<meta property="og:description" content="Flutter apps with on-device computer vision. Shipped Formetric to the App Store &amp; Google Play: 26–28 FPS pose tracking and ±3.2 BPM camera heart rate.">
+<meta property="og:description" content="Flutter apps with on-device computer vision. Built and shipped Formetric for iOS &amp; Android: 26–28 FPS pose tracking and camera-based heart rate.">
 <meta property="og:image" content="https://themusoftware.github.io/portfolio/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mustafa Kazi — Mobile Software Engineer. Formetric app screenshots with pose tracking and heart-rate metrics.">
+<meta property="og:image:alt" content="Mustafa Kazi — Mobile Software Engineer. Formetric app screenshots with pose tracking and heart-rate screens.">
 <meta property="og:site_name" content="Mustafa Kazi Portfolio">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mustafa Kazi — Mobile Software Engineer (Flutter &amp; On-Device AI)">
-<meta name="twitter:description" content="Flutter apps with on-device computer vision. Shipped Formetric to the App Store &amp; Google Play: 26–28 FPS pose tracking and ±3.2 BPM camera heart rate.">
+<meta name="twitter:description" content="Flutter apps with on-device computer vision. Built and shipped Formetric for iOS &amp; Android: 26–28 FPS pose tracking and camera-based heart rate.">
 <meta name="twitter:image" content="https://themusoftware.github.io/portfolio/og-cover.jpg">
-<meta name="twitter:image:alt" content="Mustafa Kazi — Mobile Software Engineer. Formetric app screenshots with pose tracking and heart-rate metrics.">
+<meta name="twitter:image:alt" content="Mustafa Kazi — Mobile Software Engineer. Formetric app screenshots with pose tracking and heart-rate screens.">
 
 <!-- Schema.org JSON-LD Structured Data for Google -->
 <script type="application/ld+json">
@@ -763,6 +763,7 @@
   .ss-a{ left:calc(50% - 98px); top:28px; transform:rotate(-4deg); z-index:2; }
   .ss-b{ left:calc(50% + 2px); top:40px; transform:rotate(5deg); z-index:1; }
   .cover .app-icon{ position:absolute; left:14px; top:14px; width:40px; height:40px; border-radius:10px; z-index:3; box-shadow:0 6px 14px rgba(0,0,0,0.35); }
+  .cover-fill{ position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:cover; transition:transform .35s cubic-bezier(.2,.8,.2,1); }
   .cover--icon{ display:flex; align-items:center; justify-content:center; }
   .cover--icon .app-icon{ position:relative; left:auto; top:auto; width:84px; height:84px; border-radius:20px; }
   .cover--icon .reticle{ position:absolute; left:50%; top:50%; width:124px; height:124px; transform:translate(-50%,-50%); --bc:var(--acc-line); --bs:14px; --bw:1.5px; opacity:.85; }
@@ -772,6 +773,7 @@
     .app-card:hover .cover::after{ opacity:1; transform:scale(1); }
     .app-card:hover .ss-a{ transform:rotate(-2deg) translateY(-6px); }
     .app-card:hover .ss-b{ transform:rotate(7deg) translateY(-2px); }
+    .app-card:hover .cover-fill{ transform:scale(1.04); }
     .app-card:hover .btn-get{ background:var(--solid-bg); color:var(--solid-fg); border-color:var(--solid-bg); }
   }
   .app-card:focus-within .cover::after{ opacity:1; transform:scale(1); }
@@ -785,6 +787,7 @@
   .app-icon img{ display:block; width:100%; height:100%; object-fit:cover; border-radius:inherit; }
   .icon-formetric{ background:linear-gradient(135deg,#FF6B47,#7A1F0E); }
   .icon-berry{ background:linear-gradient(135deg,#FF6B6B,#845EC2); }
+  .icon-brainmri{ background:#05080A; }
   .icon-mira{ background:linear-gradient(135deg,#F9F871,#FFC75F,#FF9671); }
   .icon-staraura{ background:linear-gradient(135deg,#845EC2,#D65DB1,#FF6F91); }
   .icon-berbery{ background:linear-gradient(135deg,#2C73D2,#008E97); }
@@ -1202,7 +1205,7 @@
 
       <p class="hero-sub">
         I built and shipped <strong>Formetric</strong> to the App Store and Google Play — 33-point pose tracking and
-        camera-based heart rate, fully on&#8209;device. Previously a Flutter developer on live puzzle games at
+        camera-based heart rate, processed on&#8209;device. Previously a Flutter developer on live puzzle games at
         Berry Games; now pursuing an M.Sc. in Computer Engineering.
       </p>
 
@@ -1248,7 +1251,7 @@
             <span class="bbox bbox-sig brackets" aria-hidden="true"></span>
           </span>
         </button>
-        <span class="chip chip-bpm hot" aria-hidden="true"><b>±3.2</b> BPM</span>
+        <span class="chip chip-bpm hot" aria-hidden="true"><b>PPG</b> · FFT</span>
 
         <span class="lead-line" aria-hidden="true"></span>
         <button class="loupe" type="button" data-shots="formetric" data-index="2" aria-label="Enlarge Formetric screenshot: real-time heart-rate signal chart">
@@ -1261,11 +1264,11 @@
           <span class="loupe-br brackets" aria-hidden="true"></span>
         </button>
 
-        <span class="chip chip-dev" aria-hidden="true">100% ON&#8209;DEVICE</span>
+        <span class="chip chip-dev" aria-hidden="true">ON&#8209;DEVICE VISION</span>
       </div>
       <figcaption class="stage-cap" id="stageCaption">
         <span class="fig">FIG. 01</span>
-        <span class="txt">Formetric, running on-device: live pose tracking and camera heart rate. Tap a screen to enlarge.</span>
+        <span class="txt">Formetric v1: on-device pose tracking and camera heart rate. Tap a screen to enlarge.</span>
         <button class="stage-more" type="button" data-shots="formetric" data-index="0" aria-label="View all 5 Formetric screenshots"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>5 screens</button>
       </figcaption>
     </figure>
@@ -1275,7 +1278,7 @@
     <div class="stats">
       <div class="stat">
         <div class="stat-num">3</div>
-        <div class="stat-label">Live store titles: Formetric + 2 Berry Games puzzles</div>
+        <div class="stat-label">Store titles shipped: Formetric + 2 Berry Games puzzles</div>
       </div>
       <div class="stat">
         <div class="stat-num">1st <button class="stat-link" type="button" data-preview-img="awards/genai.webp" data-preview-title="GenAI: Idea-to-Product Marathon — 1st Place certificate" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>View certificate</button></div>
@@ -1308,17 +1311,16 @@
           <div class="feature-head">
             <div class="app-icon modal-app-icon icon-formetric"><img src="app_ico/web/formetric-logo.webp" alt="" width="72" height="72" loading="lazy" decoding="async"></div>
             <div>
-              <div class="feature-eyebrow"><span class="rec-dot" aria-hidden="true"></span>Flagship · Live on App Store &amp; Google Play</div>
+              <div class="feature-eyebrow"><span class="rec-dot" aria-hidden="true"></span>Flagship · Shipped on iOS &amp; Android</div>
               <h3 id="formetric-title">Formetric</h3>
             </div>
           </div>
-          <p class="lead">AI fitness coach that needs no wearable. Google ML Kit tracks 33 body landmarks in real time to score exercise form, and the phone camera measures heart rate through PPG signal processing (FFT + Kalman filtering). Everything runs on-device for privacy. I owned the product end to end — <strong>architecture, ML integration and store releases</strong> — and took it to 1st place at a 2-day GenAI hackathon.</p>
+          <p class="lead">AI fitness coach that needs no wearable. Google ML Kit tracks 33 body landmarks on-device in real time to score exercise form. The first releases also measured heart rate through the phone camera (PPG + FFT). Development ended in 2026. I owned the product end to end — <strong>architecture, ML integration and store releases</strong> — and took it to 1st place at a 2-day GenAI hackathon.</p>
           <div class="feature-badges">
-            <span class="badge">Flutter</span><span class="badge">Google ML Kit</span><span class="badge">FFT</span><span class="badge">Kalman Filter</span><span class="badge">MVVM / Onion</span>
+            <span class="badge">Flutter</span><span class="badge">Google ML Kit</span><span class="badge">PPG / FFT</span><span class="badge">GetX</span><span class="badge">Supabase</span>
           </div>
           <div class="feature-links">
-            <a class="btn btn-solid" href="https://apps.apple.com/tr/app/formetric/id6756895783" target="_blank" rel="noopener">App Store ↗</a>
-            <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.musoftware.formetric" target="_blank" rel="noopener">Google Play ↗</a>
+            <a class="btn btn-solid" href="https://play.google.com/store/apps/details?id=com.musoftware.formetric" target="_blank" rel="noopener">Google Play ↗</a>
             <button class="btn btn-ghost" type="button" data-open-app="formetric" aria-haspopup="dialog">Screenshots &amp; details</button>
           </div>
         </div>
@@ -1326,8 +1328,8 @@
           <div class="readout-title" aria-hidden="true"><span>READOUT · FORMETRIC</span><span class="rec-dot"></span></div>
           <div class="metric-row"><span class="metric-val">26–28 FPS</span><span class="metric-key">real-time pose detection</span></div>
           <div class="metric-row"><span class="metric-val">33 pts</span><span class="metric-key">body landmarks tracked</span></div>
-          <div class="metric-row"><span class="metric-val hot">±3.2 BPM</span><span class="metric-key">camera heart-rate accuracy</span></div>
-          <div class="metric-row"><span class="metric-val">100%</span><span class="metric-key">on-device processing</span></div>
+          <div class="metric-row"><span class="metric-val hot">PPG + FFT</span><span class="metric-key">camera heart rate (v1)</span></div>
+          <div class="metric-row"><span class="metric-val">2</span><span class="metric-key">platforms shipped: iOS &amp; Android</span></div>
           <div class="metric-row"><span class="metric-val">1st</span><span class="metric-key">GenAI hackathon place</span></div>
         </div>
       </div>
@@ -1354,7 +1356,7 @@
             <button class="phone" type="button" data-shots="formetric" data-index="2" aria-label="Enlarge Formetric screenshot 3: real-time heart rate monitor">
               <span class="screen s-f3"><img src="app_screenshoots/thumb/formetric3.webp" width="440" height="954" alt="" loading="lazy" decoding="async"></span>
             </button>
-            <p class="fshot-cap"><span class="n hot">02c</span>Real-time heart rate monitor</p>
+            <p class="fshot-cap"><span class="n hot">02c</span>Camera heart rate (v1)</p>
           </div>
           <div class="fshot">
             <button class="phone" type="button" data-shots="formetric" data-index="3" aria-label="Enlarge Formetric screenshot 4: workout library">
@@ -1375,7 +1377,7 @@
     <div class="catalog-head">
       <h3 class="catalog-title">More projects</h3>
       <div class="filter-bar" role="group" aria-label="Filter projects">
-        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (9)</button>
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (10)</button>
         <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI</button>
         <button class="filter-btn" type="button" data-filter="games" aria-pressed="false">Games</button>
         <button class="filter-btn" type="button" data-filter="opensource" aria-pressed="false">Open source</button>
@@ -1392,11 +1394,26 @@
         <div class="app-card-info">
           <div class="app-category">Puzzle games · Team</div>
           <h4 class="app-title">Berry Mahjong &amp; Snaptiles</h4>
-          <p class="app-subtitle">Flutter developer on live puzzle titles at Berry Games</p>
+          <p class="app-subtitle">Flutter development, playable ads &amp; product ideation at Berry Games</p>
         </div>
         <div class="app-card-foot">
           <div class="app-rating status-live"><span class="status-dot"></span>Live store titles</div>
           <button class="btn-get" type="button" aria-haspopup="dialog" aria-label="Berry Mahjong and Snaptiles details">Details</button>
+        </div>
+      </article>
+
+      <article class="app-card" data-tags="ai" data-app="brainmri">
+        <div class="cover" style="--tint:#2F9FB0">
+          <img class="cover-fill" src="app_screenshoots/thumb/brainmri-cover.webp" width="800" height="640" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="app-card-info">
+          <div class="app-category">Medical imaging · Python</div>
+          <h4 class="app-title">Brain MRI 3D</h4>
+          <p class="app-subtitle">Offline tool that segments brain MRI scans and explains the findings in 3D</p>
+        </div>
+        <div class="app-card-foot">
+          <div class="app-rating"><span class="status-dot"></span>Research prototype</div>
+          <button class="btn-get" type="button" aria-haspopup="dialog" aria-label="Brain MRI 3D details">Details</button>
         </div>
       </article>
 
@@ -1554,7 +1571,7 @@
           <h3 class="tk-role">Flutter Developer</h3>
           <p class="tk-org"><img class="logo icon-berry" src="app_ico/web/berry-logo.webp" alt="" width="26" height="26" loading="lazy" decoding="async">Berry Games</p>
         </div>
-        <p class="tk-desc">Flutter developer on live mobile puzzle games — Berry Mahjong and Snaptiles — published on the App Store and Google Play. Supported release management across both storefronts and ran analytics reviews that informed product decisions.</p>
+        <p class="tk-desc">Flutter developer on live mobile puzzle games — Berry Mahjong and Snaptiles — published on the App Store and Google Play. Developed playable ads and new product ideas, supported release management across both storefronts, and ran analytics reviews that informed product decisions.</p>
       </li>
       <li class="tk-item">
         <div class="tk-date">Nov 2025 — Jun 2026</div>
@@ -1607,7 +1624,7 @@
         <h3 class="skill-group-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8V4h4M17 4h4v4M21 16v4h-4M7 20H3v-4"/><circle cx="12" cy="7.5" r="1.6"/><path d="M12 9.5v5M9 11.5l3-1 3 1M10 18l2-3.5 2 3.5"/></svg>Vision &amp; Signal</h3>
         <div class="skill-tags">
           <span class="tag">Google ML Kit</span><span class="tag">Pose Detection</span>
-          <span class="tag sig">Camera PPG</span><span class="tag sig">FFT</span><span class="tag sig">Kalman Filtering</span>
+          <span class="tag sig">Camera PPG</span><span class="tag sig">FFT</span>
         </div>
       </div>
       <div class="skill-group">
@@ -1756,13 +1773,12 @@
       category: 'HEALTH & FITNESS · AI & COMPUTER VISION',
       title: 'Formetric',
       subtitle: 'AI-powered fitness & posture analysis, no wearable required',
-      rating: 'Live on App Store & Google Play · Hackathon 1st place',
-      platform: 'iOS & Android', framework: 'Flutter', state: 'MVVM / Onion', backend: 'On-device ML',
-      desc: 'Formetric uses Google ML Kit for real-time 33-point body tracking (26–28 FPS) and derives heart rate from the smartphone camera using Fast Fourier Transform (FFT) & Kalman filtering. Won 1st place at the 2-day GenAI: Idea-to-Product Marathon (Çukurova University) and raised investment to build a company.',
-      highlights: ['26–28 FPS real-time 33-point pose detection', '±3.2 BPM camera-based PPG heart rate accuracy', '100% on-device, privacy-first processing', '1st place at a 2-day GenAI hackathon; raised funding'],
-      tags: ['Flutter', 'Dart', 'Google ML Kit', 'FFT Filter', 'Kalman Filtering', 'On-Device AI'],
+      rating: 'Shipped on iOS & Android · Hackathon 1st place',
+      platform: 'iOS & Android', framework: 'Flutter', state: 'GetX', backend: 'Supabase & Firebase',
+      desc: 'Formetric uses Google ML Kit for real-time 33-point body tracking (26–28 FPS), processed on-device. The first releases also derived heart rate from the smartphone camera (PPG) with a Fast Fourier Transform; the feature was later removed. AI coaching runs on Gemini, with Supabase and Firebase as the backend. Development ended in 2026.\n\nWon 1st place at the 2-day GenAI: Idea-to-Product Marathon (Çukurova University) and raised investment to build a company.',
+      highlights: ['26–28 FPS real-time 33-point pose detection', 'Camera-based PPG heart rate with FFT in the first releases', 'Pose tracking processed on-device; AI coach powered by Gemini', '1st place at a 2-day GenAI hackathon; raised funding'],
+      tags: ['Flutter', 'Dart', 'Google ML Kit', 'PPG / FFT', 'GetX', 'Supabase', 'Gemini', 'On-Device AI'],
       links: [
-        { text: 'App Store ↗', url: 'https://apps.apple.com/tr/app/formetric/id6756895783' },
         { text: 'Google Play ↗', url: 'https://play.google.com/store/apps/details?id=com.musoftware.formetric' }
       ],
       screenshots: shots('formetric', 5)
@@ -1774,11 +1790,24 @@
       subtitle: 'Flutter developer on Berry Mahjong & Snaptiles (App Store & Google Play)',
       rating: 'Live store titles · team project',
       platform: 'iOS & Android', framework: 'Flutter', state: 'GetX', backend: 'Firebase & Analytics',
-      desc: 'Flutter developer on mobile puzzle games — Berry Mahjong and Snaptiles — published on the App Store and Google Play. Supported storefront release management and ran analytics reviews that informed product decisions.',
-      highlights: ['Contributed to Berry Mahjong & Snaptiles, live on App Store & Google Play', 'Storefront release management & app versioning across both platforms', 'Analytics tracking & performance reviews to inform product decisions'],
-      tags: ['Flutter', 'Dart', 'GetX', 'Firebase', 'App Store', 'Google Play'],
+      desc: 'Flutter developer on mobile puzzle games — Berry Mahjong and Snaptiles — published on the App Store and Google Play. Developed playable ads and new product ideas, supported storefront release management, and ran analytics reviews that informed product decisions.',
+      highlights: ['Contributed to Berry Mahjong & Snaptiles, live on App Store & Google Play', 'Developed playable ads (interactive ad creatives) for the games', 'Developed product ideas together with the team', 'Storefront release management & app versioning across both platforms', 'Analytics tracking & performance reviews to inform product decisions'],
+      tags: ['Flutter', 'Dart', 'GetX', 'Firebase', 'Playable Ads', 'Product Ideation', 'App Store', 'Google Play'],
       links: [{ text: 'Berry Games ↗', url: 'https://www.playberrygames.com/#games' }],
       screenshots: shots('berry', 2)
+    },
+    brainmri: {
+      iconClass: 'icon-brainmri', iconImg: 'app_ico/web/brainmri-logo.webp',
+      category: 'MEDICAL IMAGING · AI',
+      title: 'Brain MRI 3D',
+      subtitle: 'Offline brain MRI segmentation, 3D viewing & plain-language findings',
+      rating: 'Research prototype · not a medical device',
+      platform: 'macOS · browser UI', framework: 'Python · PyTorch / MONAI', state: 'Flask + NiiVue', backend: 'Local only',
+      desc: 'Reads brain MRI scans in DICOM format, marks tumor / edema, air and fluid-filled cavities in separate colors, measures their volumes and explains the result in Turkish. It combines pretrained networks (SynthStrip, MONAI BraTS SegResNet) with rule-based checks; no language model writes the findings, and scans never leave the computer.\n\nFor research and education only — not a medical device, not for diagnosis or treatment. MRI shown: ReMIND dataset (Juvekar et al. 2023, TCIA), CC BY 4.0; the tumor in the 3D model view is synthetic.',
+      highlights: ['Located all 4 expert-annotated tumors in a 9-case held-out set; overlap varied widely (Dice 0.28–0.90)', 'No false findings in 2 healthy volunteers — the sample is too small for clinical claims', 'Rigidly aligns earlier and later scans to compare volumes side by side', 'Evaluated automatic residual-tumor models and left them out because the error was too high'],
+      tags: ['Python', 'PyTorch', 'MONAI', 'SimpleITK', 'DICOM', '3D Segmentation', 'NiiVue', 'Flask'],
+      links: [],
+      screenshots: shots('brainmri', 3).map(s => ({ ...s, w: 1024, h: 640 }))
     },
     berbery: {
       iconClass: 'icon-berbery', iconImg: 'app_ico/web/berbery-logo.webp',
@@ -2030,7 +2059,7 @@
     const galleryHtml = n
       ? `<h3 class="modal-section-title">Screenshots</h3>
          <div class="modal-gallery">
-           ${data.screenshots.map((s, i) => `<button type="button" class="shot" data-index="${i}" aria-label="Open ${data.title} screenshot ${i + 1} of ${n}"><img src="${s.thumb}" alt="" width="440" height="953" loading="lazy" decoding="async"></button>`).join('')}
+           ${data.screenshots.map((s, i) => `<button type="button" class="shot" data-index="${i}" aria-label="Open ${data.title} screenshot ${i + 1} of ${n}"><img src="${s.thumb}" alt="" width="${s.w || 440}" height="${s.h || 953}" loading="lazy" decoding="async"></button>`).join('')}
          </div>`
       : '';
 
